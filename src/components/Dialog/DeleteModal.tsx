@@ -17,6 +17,8 @@ type DeleteModalProps = {
   open: boolean;
   onClose: () => void;
   onConfirm: () => void;
+
+  
 };
 
 export function DeleteModal({ open, onClose, onConfirm }: DeleteModalProps) {
